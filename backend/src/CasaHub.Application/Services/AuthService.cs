@@ -44,6 +44,11 @@ namespace CasaHub.Application.Services
                 throw new UnauthorizedException("Usuário ou senha inválidos.");
             }
 
+            if (!user.IsActive)
+            {
+                throw new UnauthorizedException("Usuário ou senha inválidos.");
+            }
+
             var token = tokenService.GenerateToken(user);
 
             return new LoginResponseDto

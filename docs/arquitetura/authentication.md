@@ -51,8 +51,9 @@ Durante a autenticação:
 1. Os dados da requisição são validados.
 2. O usuário é localizado pelo e-mail.
 3. A senha informada é comparada com o hash armazenado.
-4. Caso as credenciais sejam válidas, um JWT é gerado.
-5. A API retorna o token juntamente com os dados básicos do usuário.
+4. Caso as credenciais sejam válidas, o sistema verifica se o usuário está ativo.
+5. Caso o usuário esteja ativo, um JWT é gerado.
+6. A API retorna o token juntamente com os dados básicos do usuário.
 
 Exemplo de resposta:
 
